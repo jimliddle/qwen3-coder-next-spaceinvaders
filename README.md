@@ -1,4 +1,6 @@
-This is a space invaders clone written using the local AI model Qwen3-Coder-Next. 
+This is a space invaders clone written using the local AI model Qwen3-Coder-Next.
+
+Access it at: https://jimliddle.github.io/qwen3-coder-next-spaceinvaders/
 
 This was fusion coded on Mac Mx5 Pro 128GB RAM. The model is the 80B Q8 version.
 
